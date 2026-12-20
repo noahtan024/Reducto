@@ -13,6 +13,13 @@ def test_empty() -> None:
     assert stringify({"a": {"b": {"c": {}}}}) == ""
 
 
+
+def test_empty() -> None:
+    assert stringify({}) == ""
+    assert stringify({"a": {}}) == ""
+    assert stringify({"a": {"b": {"c": {}}}}) == ""
+
+
 def test_basic() -> None:
     assert stringify({"a": 1}) == "a=1"
     assert stringify({"a": "b"}) == "a=b"
